@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Map of Cagayan de Oro City with flood data source information.">
+    <title>CDO Flood Watch | Flood Map</title>
+    <link rel="stylesheet" href="css/web.css">
+<link rel="stylesheet" href="css/flood-map.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav class="navigation" aria-label="Main navigation">
+        <a class="brand" href="web.html"><span>CDO</span> FLOOD WATCH</a>
+        <div>
+            <a href="web.html">Dashboard</a>
+            <a href="flood-map.html" aria-current="page">Flood map</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="page-width">
+            <p class="eyebrow">FLOOD MONITORING SYSTEM</p>
+            <h1>Cagayan de Oro Flood Map</h1>
+            <p>View the uploaded flood footprint image and reference information about flood data sources.</p>
+        </div>
+    </header>
+
+    <main id="main" class="page-width map-layout">
+        <section class="map-card" aria-labelledby="map-title">
+            <div class="map-heading">
+                <div>
+                    <p class="eyebrow">FLOOD FOOTPRINT</p>
+                    <h2 id="map-title">Cagayan de Oro City</h2>
+                </div>
+                <span class="demo-label">Uploaded image</span>
+            </div>
+            <figure class="flood-footprint">
+                <img
+                    class="flood-footprint-image"
+                    src="Flood-footprint-map-showing-Cagayan-de-Oro-right-and-nearby-Iligan-city-left-along.webp"
+                    alt="Flood footprint map showing Cagayan de Oro City and nearby Iligan City"
+                    loading="lazy">
+                <figcaption>Uploaded flood footprint map showing Cagayan de Oro and nearby Iligan City.</figcaption>
+            </figure>
+        </section>
+
+        <aside class="map-card" aria-labelledby="sources-title">
+            <p class="eyebrow">MAP DETAILS</p>
+            <h2 id="sources-title">Data sources</h2>
+            <p class="intro">These sources are references only; their hazard layers are not loaded on this page.</p>
+
+            <div class="source">
+                <strong>Flood Susceptibility</strong>
+                <span>MGB hazard information</span>
+            </div>
+            <div class="source">
+                <strong>Flood Impact</strong>
+                <span>DOST-ASTI satellite-derived information</span>
+            </div>
+
+            <div class="location">
+                <p><span>Area</span>Cagayan de Oro City</p>
+                <p><span>Hazard type</span>Flood</p>
+                <p><span>Assessment</span>Refer to a verified map layer</p>
+            </div>
+
+            <a class="button" href="https://www.floodmap.net/?gi=1721080" target="_blank" rel="noopener noreferrer">
+                Open CDO Flood Map ↗
+            </a>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <a class="rabnd" href="web.html"><span>CDO</span> FLOOD WATCH</a>
+        <p>This academic demonstration does not provide live flood measurements or official risk assessments.</p>
+        <small>© 2026 CDO Flood Watch</small>
+    </footer>
+</body>
+</html>
